@@ -1,0 +1,8 @@
+{
+  "name": "NexusRAG - Technical Q&A & Benchmarking Suite",
+  "description": "Production-grade RAG technical Q&A assistant with vector retrieval, multi-model evaluation, prompt engineering variants, and cloud deployment benchmarking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
